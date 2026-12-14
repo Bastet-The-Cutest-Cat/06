@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\vector_editor.dir\\main.cpp.obj -c C:\\06\\main.cpp",
+  "file": "C:/06/main.cpp",
+  "output": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)/CMakeFiles/vector_editor.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\vector_editor.dir\\Circle.cpp.obj -c C:\\06\\Circle.cpp",
+  "file": "C:/06/Circle.cpp",
+  "output": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)/CMakeFiles/vector_editor.dir/Circle.cpp.obj"
+},
+{
+  "directory": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\vector_editor.dir\\Rectangle.cpp.obj -c C:\\06\\Rectangle.cpp",
+  "file": "C:/06/Rectangle.cpp",
+  "output": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)/CMakeFiles/vector_editor.dir/Rectangle.cpp.obj"
+},
+{
+  "directory": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\vector_editor.dir\\Document.cpp.obj -c C:\\06\\Document.cpp",
+  "file": "C:/06/Document.cpp",
+  "output": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)/CMakeFiles/vector_editor.dir/Document.cpp.obj"
+},
+{
+  "directory": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\vector_editor.dir\\CanvasView.cpp.obj -c C:\\06\\CanvasView.cpp",
+  "file": "C:/06/CanvasView.cpp",
+  "output": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)/CMakeFiles/vector_editor.dir/CanvasView.cpp.obj"
+},
+{
+  "directory": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\vector_editor.dir\\EditorController.cpp.obj -c C:\\06\\EditorController.cpp",
+  "file": "C:/06/EditorController.cpp",
+  "output": "C:/06/out/build/GCC 16.2.0 x86_64-w64-mingw32 (ucrt64)/CMakeFiles/vector_editor.dir/EditorController.cpp.obj"
+}
+]

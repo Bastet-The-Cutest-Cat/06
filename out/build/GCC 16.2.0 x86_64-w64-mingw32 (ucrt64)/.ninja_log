@@ -1,0 +1,15 @@
+# ninja log v7
+34	911	8189665505698786	CMakeFiles/vector_editor.dir/CanvasView.cpp.obj	92ef0aa505ccb0e8
+18	929	8189665505526870	CMakeFiles/vector_editor.dir/Rectangle.cpp.obj	320fc5b61b293f34
+11	945	8189665505462646	CMakeFiles/vector_editor.dir/Circle.cpp.obj	46d1fa141429abc2
+5	1043	8189665505397609	CMakeFiles/vector_editor.dir/main.cpp.obj	57d44c84ad8c8005
+44	1159	8189665505791050	CMakeFiles/vector_editor.dir/EditorController.cpp.obj	7f3575b8d57c2d64
+26	1212	8189665505614562	CMakeFiles/vector_editor.dir/Document.cpp.obj	369b97defc8b7230
+1212	1443	8189665517474091	vector_editor.exe	57c5249b708703e2
+22	916	8189667163625969	CMakeFiles/vector_editor.dir/Rectangle.cpp.obj	320fc5b61b293f34
+16	949	8189667163567810	CMakeFiles/vector_editor.dir/Circle.cpp.obj	46d1fa141429abc2
+36	1029	8189667163769242	CMakeFiles/vector_editor.dir/CanvasView.cpp.obj	92ef0aa505ccb0e8
+9	1178	8189667163498227	CMakeFiles/vector_editor.dir/main.cpp.obj	57d44c84ad8c8005
+43	1276	8189667163836796	CMakeFiles/vector_editor.dir/EditorController.cpp.obj	7f3575b8d57c2d64
+29	1336	8189667163708453	CMakeFiles/vector_editor.dir/Document.cpp.obj	369b97defc8b7230
+1336	1512	8189667176775057	vector_editor.exe	57c5249b708703e2
